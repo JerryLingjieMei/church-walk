@@ -705,6 +705,41 @@
         }
 
         // ── Auto-cycle ──
+        function toggleAutoMode(enabled) {
+            autoCycle = enabled;
+            const btn = document.getElementById('autoBtn');
+            const label = document.getElementById('auto-label');
+            const intervalCtrl = document.querySelector('.interval-control');
+            
+            label.textContent = autoCycle ? 'Auto' : 'Manual';
+            btn.classList.toggle('playing', autoCycle);
+            
+            // Toggle visibility of interval setting
+            if (intervalCtrl) {
+                intervalCtrl.style.display = autoCycle ? '' : 'none';
+            }
+
+            if (!autoCycle) {
+                // Clear any running timers
+                if (intervalId) clearInterval(intervalId);
+                if (progressIntervalId) cancelAnimationFrame(progressIntervalId);
+                if (preloadTimeoutId) clearTimeout(preloadTimeoutId);
+                
+                // CRITICAL: Stop any background loading/swapping immediately
+                preloadFrame.onload = null;
+                preloadFrame.src = 'about:blank';
+                nextPreloaded = false;
+                preloadedIndex = -1;
+
+                document.getElementById('progress-bar').style.display = 'none';
+                progressFill.style.width = '0%';
+            } else {
+                startProgress();
+                startCycle();
+                schedulePreload();
+            }
+        }
+
         function startCycle() {
             if (intervalId) clearInterval(intervalId);
             intervalId = setInterval(() => {
@@ -714,38 +749,36 @@
             }, CYCLE_MS);
         }
 
-        function jumpTo(index) {
-            if (intervalId) clearTimeout(intervalId);
+        function jumpTo(index, manual = true) {
+            if (manual) toggleAutoMode(false);
+            if (intervalId) clearInterval(intervalId); // Fix: use clearInterval for intervalIds
             loadSplat(index);
         }
 
+        // ── Iframe Interaction Sensing ──
+        // Detect clicking into the splat viewer via window blur focus change
+        window.addEventListener('blur', function() {
+            setTimeout(() => {
+                if (document.activeElement === frameA || document.activeElement === frameB) {
+                    if (autoCycle) {
+                        console.log("Splat viewer interaction detected. Pausing.");
+                        toggleAutoMode(false);
+                    }
+                }
+            }, 100);
+        });
+
         // ── Controls ──
         document.getElementById('prevBtn').addEventListener('click', () => {
-            jumpTo((currentIndex - 1 + splats.length) % splats.length);
+            jumpTo((currentIndex - 1 + splats.length) % splats.length, true);
         });
 
         document.getElementById('nextBtn').addEventListener('click', () => {
-            jumpTo((currentIndex + 1) % splats.length);
+            jumpTo((currentIndex + 1) % splats.length, true);
         });
 
         document.getElementById('autoBtn').addEventListener('click', () => {
-            autoCycle = !autoCycle;
-            const btn = document.getElementById('autoBtn');
-            const label = document.getElementById('auto-label');
-            label.textContent = autoCycle ? 'Auto' : 'Manual';
-            btn.classList.toggle('playing', autoCycle);
-
-            if (!autoCycle) {
-                if (intervalId) clearInterval(intervalId);
-                if (progressIntervalId) cancelAnimationFrame(progressIntervalId);
-                if (preloadTimeoutId) clearTimeout(preloadTimeoutId);
-                document.getElementById('progress-bar').style.display = 'none';
-                progressFill.style.width = '0%';
-            } else {
-                startProgress();
-                startCycle();
-                schedulePreload();
-            }
+            toggleAutoMode(!autoCycle);
         });
 
         // ── Refresh-seconds control ──
@@ -946,11 +979,11 @@
 
         // ── Init ──
         buildThumbs();
+        toggleAutoMode(true); // Ensure UI syncs with default state
         
         // Delay splat initialization slightly to give YouTube IFrame API network bandwidth precedence
         setTimeout(() => {
             loadSplat(0, false);
-            startCycle();
         }, 150);
 
         // Handle first load with an "Enter" interaction to bypass Chrome's audio restriction
