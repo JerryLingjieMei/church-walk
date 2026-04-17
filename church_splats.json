@@ -1,0 +1,1602 @@
+[
+  {
+    "url": "https://superspl.at/scene/c67edb74",
+    "title": "Gothic Church - Kefermarkt",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/c67edb74/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 1,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/c67edb74",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/c67edb74/v1/xl.webp",
+        "alt": "Gothic Church - Kefermarkt",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/34eb266d",
+    "title": "Church of the Holy Apostles - Surp Arak'elots (2022)",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/34eb266d/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 2,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/34eb266d",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/34eb266d/v1/xl.webp",
+        "alt": "Church of the Holy Apostles - Surp Arak'elots (2022)",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/1d0d477d",
+    "title": "Eglise Chenillé-Changé",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/1d0d477d/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 3,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/1d0d477d",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/1d0d477d/v1/xl.webp",
+        "alt": "Eglise Chenillé-Changé",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/abb4c5b2",
+    "title": "St John the Baptist - Nash",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/abb4c5b2/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 4,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/abb4c5b2",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/abb4c5b2/v1/xl.webp",
+        "alt": "St John the Baptist - Nash",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/88648ea9",
+    "title": "Townchurch - Giesshuebl",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/88648ea9/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 5,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/88648ea9",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/88648ea9/v1/xl.webp",
+        "alt": "Townchurch - Giesshuebl",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/581da95b",
+    "title": "Église de la Trinité",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/581da95b/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 8,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/581da95b",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/581da95b/v1/xl.webp",
+        "alt": "Église de la Trinité",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/cc32763e",
+    "title": "Monastery of the Hripsimian Virgins",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/cc32763e/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 9,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/cc32763e",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/cc32763e/v1/xl.webp",
+        "alt": "Monastery of the Hripsimian Virgins",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/b6cfafaf",
+    "title": "Antiphonitis Church - North Cyprus",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/b6cfafaf/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 11,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/b6cfafaf",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/b6cfafaf/v1/xl.webp",
+        "alt": "Antiphonitis Church - North Cyprus",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/de15e022",
+    "title": "St Thomas of Canterbury Church - Brentwood - UK",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/de15e022/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 12,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/de15e022",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/de15e022/v1/xl.webp",
+        "alt": "St Thomas of Canterbury Church - Brentwood - UK",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/46706cc9",
+    "title": "Church of the Redeemer (Surp Amenaprgitch)",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/46706cc9/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 13,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/46706cc9",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/46706cc9/v1/xl.webp",
+        "alt": "Church of the Redeemer (Surp Amenaprgitch)",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/c218d565",
+    "title": "Iceland Church",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/c218d565/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 14,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/c218d565",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/c218d565/v1/xl.webp",
+        "alt": "Iceland Church",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/8a15b08e",
+    "title": "Scrovegni Chapel Synthetic 3DGS",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/8a15b08e/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 16,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/8a15b08e",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/8a15b08e/v1/xl.webp",
+        "alt": "Scrovegni Chapel Synthetic 3DGS",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/6ab0cfc3",
+    "title": "Magi Chapel",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/6ab0cfc3/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 17,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/6ab0cfc3",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/6ab0cfc3/v1/xl.webp",
+        "alt": "Magi Chapel",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/05688647",
+    "title": "HUERFANOS CHURCH V2",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/05688647/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 18,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/05688647",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/05688647/v1/xl.webp",
+        "alt": "HUERFANOS CHURCH V2",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/90ca360a",
+    "title": "Chapelle Saint-Laurent - Cathédrale de Strasbourg",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/90ca360a/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 20,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/90ca360a",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/90ca360a/v1/xl.webp",
+        "alt": "Chapelle Saint-Laurent - Cathédrale de Strasbourg",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/baca535f",
+    "title": "Veldre Kirke",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/baca535f/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 21,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/baca535f",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/baca535f/v1/xl.webp",
+        "alt": "Veldre Kirke",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/fbcfea6d",
+    "title": "Echillais Church",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/fbcfea6d/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 24,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/fbcfea6d",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/fbcfea6d/v1/xl.webp",
+        "alt": "Echillais Church",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/53858213",
+    "title": "Wrocław Chateral Church west portal",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/53858213/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 25,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/53858213",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/53858213/v1/xl.webp",
+        "alt": "Wrocław Chateral Church west portal",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/8577ac04",
+    "title": "Alexander Nevsky Church, Sofia",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/8577ac04/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 26,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/8577ac04",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/8577ac04/v1/xl.webp",
+        "alt": "Alexander Nevsky Church, Sofia",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/f45452d0",
+    "title": "St Peter-on-the-Wall",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/f45452d0/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 29,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/f45452d0",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/f45452d0/v1/xl.webp",
+        "alt": "St Peter-on-the-Wall",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/5c8c9e76",
+    "title": "Church",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/5c8c9e76/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 30,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/5c8c9e76",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/5c8c9e76/v1/xl.webp",
+        "alt": "Church",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/e639800a",
+    "title": "Church",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/e639800a/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 31,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/e639800a",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/e639800a/v1/xl.webp",
+        "alt": "Church",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/cac4eb8f",
+    "title": "Church",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/cac4eb8f/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 33,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/cac4eb8f",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Church",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/cac4eb8f/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/07466c66",
+    "title": "Grote Kerk, Haarlem",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/07466c66/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 34,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/07466c66",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Grote Kerk, Haarlem",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/07466c66/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/b167b7ca",
+    "title": "Hanot Church",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/b167b7ca/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 36,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/b167b7ca",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Hanot Church",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/b167b7ca/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/567c3be9",
+    "title": "Church",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/567c3be9/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 37,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/567c3be9",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Church",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/567c3be9/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/c5fda40a",
+    "title": "Cappella del Tesoro - San Giusto, Trieste Italy (XGRIDS PortalCam)",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/c5fda40a/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 39,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/c5fda40a",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Cappella del Tesoro - San Giusto, Trieste Italy (XGRIDS PortalCam)",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/c5fda40a/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/18fe897d",
+    "title": "Abside della Assunta - San Giusto, Trieste Italy (XGRIDS PortalCam)",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/18fe897d/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 40,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/18fe897d",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Abside della Assunta - San Giusto, Trieste Italy (XGRIDS PortalCam)",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/18fe897d/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/ec811965",
+    "title": "Scrovegni Chapel",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/ec811965/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 41,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/ec811965",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Scrovegni Chapel",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/ec811965/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/2c030e2c",
+    "title": "Santo Stefano interior",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/2c030e2c/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 42,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/2c030e2c",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Santo Stefano interior",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/2c030e2c/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/3e40858f",
+    "title": "Chiesa Nuova Rome",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/3e40858f/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 43,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/3e40858f",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Chiesa Nuova Rome",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/3e40858f/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/19bebaaf",
+    "title": "Retable of Basilica and Convent of San Francisco, Lima, Peru V1",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/19bebaaf/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 44,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/19bebaaf",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Retable of Basilica and Convent of San Francisco, Lima, Peru V1",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/19bebaaf/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/970c9905",
+    "title": "Wrocław, Katedra,",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/970c9905/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 47,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/970c9905",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Wrocław, Katedra, ",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/970c9905/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/b6275015",
+    "title": "San Marco Chapter House",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/b6275015/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 49,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/b6275015",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "San Marco Chapter House",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/b6275015/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/ce7cb09d",
+    "title": "Church",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/ce7cb09d/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 50,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/ce7cb09d",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Church",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/ce7cb09d/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/20ca443b",
+    "title": "scrovegni",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/20ca443b/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 51,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/20ca443b",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "scrovegni",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/20ca443b/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/f9b2fa5b",
+    "title": "Church in Trzesowka",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/f9b2fa5b/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 54,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/f9b2fa5b",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Church in Trzesowka",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/f9b2fa5b/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/d0e7b224",
+    "title": "Church of the Holy Apostles (Surp Arak'elots)",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/d0e7b224/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 58,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/d0e7b224",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Church of the Holy Apostles (Surp Arak'elots)",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/d0e7b224/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/d5197e81",
+    "title": "Church of Saint Gregory",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/d5197e81/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 59,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/d5197e81",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Church of Saint Gregory",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/d5197e81/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/681eff47",
+    "title": "Ringsaker Kirke (Ringsaker Church)",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/681eff47/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 61,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/681eff47",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Ringsaker Kirke (Ringsaker Church)",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/681eff47/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/83692010",
+    "title": "Église Saint-Barthélemy de Vaugines",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/83692010/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 63,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/83692010",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Église Saint-Barthélemy de Vaugines",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/83692010/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/508b5403",
+    "title": "Church (Poland)",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/508b5403/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 64,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/508b5403",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Church (Poland)",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/508b5403/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/b56f5254",
+    "title": "La_Sagrada_Familia - Barcelona",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/b56f5254/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 65,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/b56f5254",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "La_Sagrada_Familia - Barcelona",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/b56f5254/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/36544293",
+    "title": "The Avenue Methodist Church, Middlesborough",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/36544293/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 67,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/36544293",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "The Avenue Methodist Church, Middlesborough",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/36544293/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/6f895d40",
+    "title": "St Swithins Church captured with Share C1",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/6f895d40/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 69,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/6f895d40",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "St Swithins Church captured with Share C1",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/6f895d40/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/06e16ff5",
+    "title": "Церква св. Михаїла (с. Саджава)",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/06e16ff5/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 71,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/06e16ff5",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Церква св. Михаїла (с. Саджава)",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/06e16ff5/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/4ccb5c69",
+    "title": "Retablo Capilla de Nuestra Señora de la Evangelización",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/4ccb5c69/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 73,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/4ccb5c69",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Retablo Capilla de Nuestra Señora de la Evangelización",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/4ccb5c69/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/912a4b02",
+    "title": "Church of the Victory - Malaga (Spain)",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/912a4b02/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 84,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/912a4b02",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Church of the Victory - Malaga (Spain)",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/912a4b02/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/43b60413",
+    "title": "Altarpiece John the Baptist, Cathedral Basilica of Lima, Lima, Peru",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/43b60413/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 87,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/43b60413",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Altarpiece John the Baptist, Cathedral Basilica of Lima, Lima, Peru",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/43b60413/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/b9816a5b",
+    "title": "Wrocław Cathedral Church, West Portal",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/b9816a5b/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 88,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/b9816a5b",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Wrocław Cathedral Church, West Portal",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/b9816a5b/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/538bacf5",
+    "title": "St Mary's Cathedral",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/538bacf5/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 94,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/538bacf5",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "St Mary's Cathedral",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/538bacf5/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/213fd04f",
+    "title": "St Mary's Cathedral",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/213fd04f/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 95,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/213fd04f",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "St Mary's Cathedral",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/213fd04f/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/435807ad",
+    "title": "St Mary's Cathedral",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/435807ad/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 96,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/435807ad",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "St Mary's Cathedral",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/435807ad/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/c24aaecd",
+    "title": "Church",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/c24aaecd/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 98,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/c24aaecd",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Church",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/c24aaecd/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/6ee94979",
+    "title": "Rustavi Sioni Church",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/6ee94979/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 103,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/6ee94979",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Rustavi Sioni Church",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/6ee94979/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/5e36fcbd",
+    "title": "Salcott Church Essex",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/5e36fcbd/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 104,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/5e36fcbd",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Salcott Church Essex",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/5e36fcbd/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/d8c1ac93",
+    "title": "St Matthews Church",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/d8c1ac93/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 106,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/d8c1ac93",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "St Matthews Church",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/d8c1ac93/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/e3ed298b",
+    "title": "Church",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/e3ed298b/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 109,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/e3ed298b",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Church",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/e3ed298b/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/37c5588e",
+    "title": "Chapelle Chambéry le Vieux",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/37c5588e/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 110,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/37c5588e",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Chapelle Chambéry le Vieux",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/37c5588e/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/cc94ec31",
+    "title": "The Crypt of Francisco Pizarro in Cathedral Basilica of Lima, Lima, Peru v1",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/cc94ec31/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 111,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/cc94ec31",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "The Crypt of Francisco Pizarro in Cathedral Basilica of Lima, Lima, Peru v1",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/cc94ec31/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/8a95faf3",
+    "title": "TrinityChapel",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/8a95faf3/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 112,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/8a95faf3",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "TrinityChapel",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/8a95faf3/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/f2bb0072",
+    "title": "church",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/f2bb0072/v1/xl.webp",
+    "setting": "indoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 114,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/f2bb0072",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "church",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/f2bb0072/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/0e2a9c8d",
+    "title": "Ancient church",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/0e2a9c8d/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 116,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/0e2a9c8d",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Ancient church",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/0e2a9c8d/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  },
+  {
+    "url": "https://superspl.at/scene/19ff449c",
+    "title": "Espoon Kirkko - Espoo Church",
+    "thumbnail": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/19ff449c/v1/xl.webp",
+    "setting": "outdoor",
+    "is_church": true,
+    "meta": {
+      "source_query_url": "https://superspl.at/?q=church&time=all",
+      "source_rank": 119,
+      "scraped_at": "2026-04-16T19:33:53.014790+00:00",
+      "anchor_text": "",
+      "anchor_attributes": {
+        "class": "block relative w-full aspect-video bg-muted rounded-md overflow-hidden group min-h-[280px] hover:ring-2 hover:ring-primary transition-all duration-300",
+        "href": "/scene/19ff449c",
+        "data-discover": "true"
+      },
+      "image_attributes": {
+        "alt": "Espoon Kirkko - Espoo Church",
+        "loading": "eager",
+        "class": "absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105",
+        "src": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/19ff449c/v1/xl.webp"
+      }
+    },
+    "church_status": "valid"
+  }
+]

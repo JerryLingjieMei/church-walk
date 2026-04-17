@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Church Walk — Gaussian Splat Gallery</title>
+    <meta name="description" content="An immersive walkthrough of churches captured as 3D Gaussian Splats, cycling through sacred spaces every 30 seconds.">
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Prioritize YouTube script loading -->
+    <link rel="preconnect" href="https://www.youtube.com">
+    <link rel="preload" href="https://www.youtube.com/iframe_api" as="script" fetchpriority="high">
+    
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --bg-dark: #050508;
+            --text-primary: #f8f5f0; /* Ivory */
+            --text-secondary: rgba(248, 245, 240, 0.55);
+            --accent: #d4af37; /* Old Gold */
+            --accent-dim: rgba(212, 175, 55, 0.2);
+            --glass: rgba(5, 5, 8, 0.75);
+            --glass-border: rgba(212, 175, 55, 0.12);
+            --vignette: radial-gradient(circle, transparent 40%, rgba(0,0,0,0.4) 110%);
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-dark);
+            color: var(--text-primary);
+            height: 100vh;
+            width: 100vw;
+            overflow: hidden;
+            position: relative;
+            cursor: default;
+        }
+
+        /* ── Immersion Overlay ── */
+        .immersion-overlay {
+            position: absolute;
+            inset: 0;
+            z-index: 5;
+            background: var(--vignette);
+            pointer-events: none;
+            opacity: 0.8;
+        }
+
+        /* ── Viewer ── */
+        #viewer-container {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+        }
+        #viewer-container iframe,
+        #viewer-container .viewer-frame {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            opacity: 0;
+            transition: opacity 0.6s ease;
+            z-index: 1;
+        }
+        #viewer-container .viewer-frame.active {
+            opacity: 1;
+            z-index: 2;
+        }
+        #viewer-container .viewer-frame.fading { opacity: 0; }
+        
+        /* Preloading state: 1x1px so WebGL cost is negligible */
+        #viewer-container .viewer-frame.preloading {
+            width: 1px;
+            height: 1px;
+            inset: auto;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+        }
+        
+
+        /* ── Hover-reveal overlays ── */
+        #title-bar,
+        #bottom-bar,
+        #progress-bar {
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            pointer-events: none; /* Block viewer as little as possible */
+        }
+        
+        /* Show when hovering via specific hotspot sensors or children */
+        #title-bar:hover,
+        #bottom-bar:hover,
+        #progress-bar:hover,
+        body.ui-visible #title-bar,
+        body.ui-visible #bottom-bar,
+        body.ui-visible #progress-bar {
+            opacity: 1;
+            pointer-events: auto; /* Re-enable clicks once visible */
+        }
+
+        /* Show progress bar when hovering title bar */
+        body:has(#title-bar:hover) #progress-bar {
+            opacity: 1;
+        }
+
+        /* Support temporary visibility (initial load / keyboard) */
+        body.ui-visible #title-bar,
+        body.ui-visible #bottom-bar,
+        body.ui-visible #progress-bar {
+            opacity: 1;
+        }
+
+        /* Top hotspot: Middle center */
+        #title-bar::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 30%; right: 30%;
+            height: 100px;
+            pointer-events: auto;
+            z-index: -1;
+        }
+
+        /* ── Top title overlay ── */
+        #title-bar {
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            z-index: 20;
+            padding: 28px 36px 20px;
+            background: linear-gradient(to bottom, rgba(10,10,15,0.85) 0%, rgba(10,10,15,0.4) 60%, transparent 100%);
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        #title-bar .left h1 {
+            font-family: 'EB Garamond', serif;
+            font-size: 2.2rem;
+            font-weight: 400;
+            font-style: italic;
+            letter-spacing: -0.01em;
+            color: var(--text-primary);
+            opacity: 0;
+            transform: translateY(-8px);
+            transition: opacity 0.8s ease-out 0.2s, transform 0.8s ease-out 0.2s;
+            text-shadow: 0 2px 20px rgba(0,0,0,0.5);
+        }
+        #title-bar .left h1.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        #title-bar .left .counter {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.65rem;
+            color: var(--text-secondary);
+            margin-top: 2px;
+            font-weight: 500;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            opacity: 0.8;
+        }
+        #title-bar .right {
+            text-align: right;
+            padding-top: 12px;
+        }
+        #title-bar .right .site-title {
+            font-family: 'EB Garamond', serif;
+            font-size: 1.1rem;
+            font-weight: 400;
+            color: var(--accent);
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            opacity: 0.9;
+        }
+
+        /* ── Progress bar ── */
+        #progress-bar {
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 3px;
+            z-index: 25;
+            background: rgba(200, 169, 110, 0.1);
+        }
+        #progress-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, var(--accent), #e8d5a8);
+            transition: width 0.3s linear;
+            box-shadow: 0 0 8px rgba(200, 169, 110, 0.5);
+        }
+
+        /* Bottom hotspots: Corners */
+        #bottom-bar::before {
+            content: '';
+            position: absolute;
+            bottom: 0; left: 30%; right: 30%;
+            height: 100px;
+            pointer-events: auto;
+            z-index: -1;
+        }
+
+        /* ── Bottom controls ── */
+        #bottom-bar {
+            position: absolute;
+            bottom: 0; left: 0; right: 0;
+            z-index: 20;
+            padding: 0 24px 20px;
+            background: linear-gradient(to top, rgba(10,10,15,0.85) 0%, rgba(10,10,15,0.4) 60%, transparent 100%);
+        }
+
+        /* Thumbnail strip */
+        #thumb-strip {
+            display: flex;
+            gap: 12px;
+            padding: 16px 0 12px;
+            overflow-x: auto;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+            scroll-behavior: smooth;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.05); /* Subtle separation */
+            margin-bottom: 12px;
+        }
+        #thumb-strip::-webkit-scrollbar { display: none; }
+
+        .thumb-item {
+            flex-shrink: 0;
+            width: 100px;
+            height: 60px;
+            border-radius: 2px;
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            border: 1px solid rgba(212, 175, 55, 0);
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            opacity: 0.4;
+            filter: grayscale(0.5);
+        }
+        .thumb-item:hover {
+            opacity: 0.8;
+            filter: grayscale(0);
+            border-color: rgba(212, 175, 55, 0.3);
+        }
+        .thumb-item.active {
+            border-color: var(--accent);
+            opacity: 1;
+            filter: grayscale(0);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+            transform: translateY(-2px);
+        }
+        .thumb-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+        .thumb-item:hover img {
+            transform: scale(1.08);
+        }
+        .thumb-item .thumb-label {
+            position: absolute;
+            bottom: 0; left: 0; right: 0;
+            padding: 4px 6px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.5rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            color: var(--text-primary);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        .thumb-item.active .thumb-label,
+        .thumb-item:hover .thumb-label {
+            opacity: 1;
+        }
+
+        /* Control row */
+        #controls-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding-top: 8px;
+        }
+
+        .ctrl-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 22px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            cursor: pointer;
+            background: var(--glass);
+            color: var(--text-primary);
+            border: 1px solid var(--glass-border);
+            border-radius: 2px; /* Sharp, premium corners */
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+        .ctrl-btn:hover {
+            background: rgba(212, 175, 55, 0.1);
+            border-color: var(--accent);
+            transform: none; /* Avoid cheesy scaling */
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.1);
+        }
+        .ctrl-btn:active { opacity: 0.7; }
+        .ctrl-btn.playing,
+        .ctrl-btn.active-filter {
+            background: rgba(212, 175, 55, 0.15);
+            border-color: var(--accent);
+            color: #fff;
+        }
+        .filter-sep {
+            width: 1px;
+            height: 16px;
+            background: rgba(212, 175, 55, 0.2);
+            flex-shrink: 0;
+            margin: 0 4px;
+        }
+        .ctrl-btn svg {
+            width: 12px;
+            height: 12px;
+            fill: currentColor;
+            opacity: 0.8;
+        }
+
+        /* Refresh-seconds input */
+        .interval-control {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 0 16px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.65rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 2px;
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+        .interval-control input[type="range"] {
+            width: 60px;
+            accent-color: var(--accent);
+            cursor: pointer;
+            opacity: 0.7;
+            transition: opacity 0.3s;
+        }
+        .interval-control input[type="range"]:hover { opacity: 1; }
+
+        #status-text {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.6rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-left: auto;
+            opacity: 0.6;
+        }
+
+        /* ── Hidden YouTube player ── */
+        .hidden-player {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 10px;
+            height: 10px;
+            opacity: 0.01;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: -1;
+        }
+
+        /* ── Loading state ── */
+        #loading-overlay {
+            position: absolute;
+            inset: 0;
+            z-index: 30;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: var(--bg-dark);
+            transition: opacity 0.8s ease;
+        }
+        #loading-overlay.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+        .loader-ring {
+            width: 48px;
+            height: 48px;
+            border: 2px solid var(--accent-dim);
+            border-top-color: var(--accent);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+        .loader-text {
+            margin-top: 16px;
+            font-family: 'EB Garamond', serif;
+            font-size: 1rem;
+            color: var(--text-secondary);
+            letter-spacing: 0.1em;
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading overlay -->
+    <div id="loading-overlay">
+        <div class="loader-ring"></div>
+        <div class="loader-text">Entering the sanctuary…</div>
+    </div>
+
+    <div class="immersion-overlay"></div>
+
+    <!-- Progress bar -->
+    <div id="progress-bar"><div id="progress-fill"></div></div>
+
+    <!-- Title bar -->
+    <div id="title-bar">
+        <div class="left">
+            <h1 id="splat-title"></h1>
+            <div class="counter" id="splat-counter"></div>
+        </div>
+        <div class="right">
+            <div class="site-title">Church Walk</div>
+        </div>
+    </div>
+
+    <!-- Viewer (dual-iframe swap for preloading) -->
+    <div id="viewer-container">
+        <iframe id="viewer-a" class="viewer-frame active" allow="fullscreen; xr-spatial-tracking" src="about:blank" title="Gaussian Splat Viewer"></iframe>
+        <iframe id="viewer-b" class="viewer-frame" allow="fullscreen; xr-spatial-tracking" src="about:blank" title="Gaussian Splat Viewer (preload)"></iframe>
+    </div>
+
+    <!-- Bottom bar -->
+    <div id="bottom-bar">
+        <div id="thumb-strip"></div>
+        <div id="controls-row">
+            <button class="ctrl-btn" id="prevBtn" title="Previous">
+                <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+                Prev
+            </button>
+            <button class="ctrl-btn playing" id="autoBtn" title="Toggle Auto-Cycle">
+                <svg viewBox="0 0 24 24"><path d="M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z"/></svg>
+                <span id="auto-label">Auto</span>
+            </button>
+            <span class="interval-control" title="Seconds between auto-transitions">
+                <input type="range" id="intervalInput" min="10" max="31" value="30" step="1">
+                <span id="intervalDisplay" style="display:inline-block; width:32px; text-align:right;">30s</span>
+            </span>
+            <button class="ctrl-btn" id="nextBtn" title="Next">
+                Next
+                <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+            </button>
+            <div class="filter-sep"></div>
+            <button class="ctrl-btn" id="filterAll" title="Show All">All</button>
+            <button class="ctrl-btn active-filter" id="filterIndoor" title="Indoor Only">
+                <svg viewBox="0 0 24 24" style="width:13px;height:13px"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+                Indoor
+            </button>
+            <button class="ctrl-btn" id="filterOutdoor" title="Outdoor Only">
+                <svg viewBox="0 0 24 24" style="width:13px;height:13px"><path d="M14 6l-3.75 5 2.85 3.8-1.6 1.2C9.81 13.75 7 10 7 10l-6 8h22L14 6z"/></svg>
+                Outdoor
+            </button>
+            <div class="filter-sep"></div>
+            <button class="ctrl-btn" id="audioBtn" title="Play Background Audio">
+                <svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+                <span id="audio-label">Audio</span>
+            </button>
+            <span id="status-text"></span>
+        </div>
+    </div>
+
+    <!-- Hidden YouTube player -->
+    <div class="hidden-player"><iframe id="player" width="1" height="1" src="https://www.youtube.com/embed/LJbxLPs_JBs?enablejsapi=1&autoplay=1&mute=1&controls=0" allow="autoplay" loading="eager" fetchpriority="high"></iframe></div>
+
+    <script src="splats.js"></script>
+    <script>
+        // ── Splat data loaded from splats.js (SPLATS_DATA) ──
+        function shuffleArray(array) {
+            for (let i = array.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [array[i], array[j]] = [array[j], array[i]];
+            }
+        }
+        
+        const allSplats = (typeof SPLATS_DATA !== 'undefined') ? SPLATS_DATA : [];
+        shuffleArray(allSplats); // Shuffle the entire dataset at the start
+        
+        let splats = allSplats.filter(s => s.setting === 'indoor');
+        let activeFilter = 'indoor';
+
+        // ── State ──
+        let currentIndex = 0;
+        let autoCycle = true;
+        let intervalId = null; // timeout id
+        let progressIntervalId = null;
+        let progressStart = 0;
+        let CYCLE_MS = 30000;
+
+        // ── Dual-iframe state ──
+        // Only 2 iframes exist: one shows the current splat, the other
+        // preloads the next. After a swap the old frame's src is cleared
+        // so at most 2 splats are loaded at any time.
+        const frameA = document.getElementById('viewer-a');
+        const frameB = document.getElementById('viewer-b');
+        let activeFrame = frameA;     // currently visible
+        let preloadFrame = frameB;    // loading next in background
+        let nextPreloaded = false;    // true when preloadFrame has finished loading
+        let preloadedIndex = -1;      // which splat index is preloaded
+        let preloadTimeoutId = null;
+
+        // ── DOM refs ──
+        const titleEl = document.getElementById('splat-title');
+        const counterEl = document.getElementById('splat-counter');
+        const progressFill = document.getElementById('progress-fill');
+        const thumbStrip = document.getElementById('thumb-strip');
+        const loadingOverlay = document.getElementById('loading-overlay');
+        const statusText = document.getElementById('status-text');
+
+        // ── Build thumbnail strip from loaded data ──
+        function buildThumbs() {
+            thumbStrip.innerHTML = '';
+            splats.forEach((s, i) => {
+                const div = document.createElement('div');
+                div.className = 'thumb-item';
+                div.dataset.index = i;
+                div.innerHTML = `<img src="${s.thumb}" alt="${s.title}" loading="lazy"><div class="thumb-label">${s.title}</div>`;
+                div.addEventListener('click', () => jumpTo(i));
+                thumbStrip.appendChild(div);
+            });
+        }
+
+        // ── Clear an iframe to free resources ──
+        function clearFrame(frame) {
+            frame.onload = null;
+            frame.classList.remove('preloading');
+            frame.src = 'about:blank';
+        }
+
+        // ── Preload the next splat in the hidden iframe ──
+        function preloadNext() {
+            const nextIndex = (currentIndex + 1) % splats.length;
+            if (preloadedIndex === nextIndex && nextPreloaded) return; // already done
+
+            nextPreloaded = false;
+            preloadedIndex = nextIndex;
+            const nextSplat = splats[nextIndex];
+            statusText.textContent = `Preloading: ${nextSplat.title}…`;
+
+            // Shrink to 1x1px so WebGL renders at negligible cost
+            // while the splat binary data downloads fully.
+            preloadFrame.classList.add('preloading');
+
+            preloadFrame.onload = function() {
+                nextPreloaded = true;
+                statusText.textContent = `Next ready: ${nextSplat.title}`;
+            };
+            
+            const parentParams = window.location.search;
+            const extraParams = parentParams ? parentParams.replace('?', '&') : '';
+            preloadFrame.src = 'https://superspl.at/s?id=' + nextSplat.id + extraParams;
+        }
+
+        // ── Swap iframes (promote preloaded to visible) ──
+        function swapFrames() {
+            // Expand preload frame to full size before showing
+            preloadFrame.classList.remove('preloading');
+
+            // Promote preload to active, hide old active
+            preloadFrame.classList.add('active');
+            preloadFrame.classList.remove('fading');
+            
+            activeFrame.classList.remove('active');
+            activeFrame.classList.add('fading');
+
+            // Swap references
+            const tmp = activeFrame;
+            activeFrame = preloadFrame;
+            preloadFrame = tmp;
+
+            // Important: Don't clear immediately, wait for fade
+            const frameToClear = preloadFrame; 
+            setTimeout(() => {
+                if (frameToClear !== activeFrame) clearFrame(frameToClear);
+            }, 600);
+        }
+
+        function schedulePreload() {
+            if (preloadTimeoutId) clearTimeout(preloadTimeoutId);
+            if (!autoCycle) return;
+            
+            const PRELOAD_LEAD_TIME = 10000; // Start preloading 5 seconds before transition
+            const elapsed = Date.now() - progressStart;
+            const timeLeft = CYCLE_MS - elapsed;
+            
+            let delay = timeLeft - PRELOAD_LEAD_TIME;
+            
+            // Safety: always wait at least 2s after current splat starts,
+            // and never wait longer than the cycle itself.
+            if (delay < 2000) delay = 2000;
+            
+            preloadTimeoutId = setTimeout(preloadNext, delay);
+        }
+
+        // ── Load a splat ──
+                function loadSplat(index, fade = true) {
+            const s = splats[index];
+            const oldIndex = currentIndex;
+            currentIndex = index;
+
+            const parentParams = window.location.search;
+            const extraParams = parentParams ? parentParams.replace('?', '&') : '';
+            const targetUrl = 'https://superspl.at/s?id=' + s.id + extraParams;
+
+            function onReadyToSwap() {
+                // Seamlessly swap the frames now that the new splat is ready
+                swapFrames();
+                // Update UI and Audio AFTER swap
+                finalizeSplatLoad(index, fade);
+            }
+
+            // If it's already preloaded and it's the right one, swap now
+            if (preloadedIndex === index && nextPreloaded) {
+                onReadyToSwap();
+                return;
+            }
+
+            // Otherwise, load it in the background frame
+            nextPreloaded = false;
+            preloadedIndex = index;
+            statusText.textContent = `Loading: ${s.title}...`;
+            
+            preloadFrame.onload = function() {
+                nextPreloaded = true;
+                statusText.textContent = `Ready: ${s.title}`;
+                onReadyToSwap();
+            };
+            preloadFrame.src = targetUrl;
+        }
+
+        function finalizeSplatLoad(index, fade) {
+            const s = splats[index];
+            
+            // Update title with animation
+            titleEl.classList.remove('visible');
+            setTimeout(() => {
+                titleEl.textContent = s.title;
+                titleEl.classList.add('visible');
+            }, 100);
+
+            counterEl.textContent = `${index + 1} of ${splats.length}`;
+
+            // Update thumbnails
+            document.querySelectorAll('.thumb-item').forEach(el => el.classList.remove('active'));
+            const activeThumb = thumbStrip.children[index];
+            if (activeThumb) {
+                activeThumb.classList.add('active');
+                activeThumb.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+            }
+
+            // Restart cycle timer only AFTER splat is fully loaded and shown
+            if (autoCycle) startCycle();
+
+            // Reset progress
+            startProgress();
+
+            // Preload the next splat in the background
+            schedulePreload();
+        }
+
+        // ── Progress bar ──
+        function startProgress() {
+            progressStart = Date.now();
+            if (progressIntervalId) cancelAnimationFrame(progressIntervalId);
+            progressFill.style.width = '0%';
+            document.getElementById('progress-bar').style.display = autoCycle ? '' : 'none';
+            if (autoCycle) {
+                function update() {
+                    const elapsed = Date.now() - progressStart;
+                    const pct = Math.min((elapsed / CYCLE_MS) * 100, 100);
+                    progressFill.style.width = pct + '%';
+                    if (pct < 100 && autoCycle) {
+                        progressIntervalId = requestAnimationFrame(update);
+                    }
+                }
+                progressIntervalId = requestAnimationFrame(update);
+            }
+        }
+
+        // ── Auto-cycle ──
+        function startCycle() {
+            if (intervalId) clearInterval(intervalId);
+            intervalId = setInterval(() => {
+                if (autoCycle) {
+                    loadSplat((currentIndex + 1) % splats.length);
+                }
+            }, CYCLE_MS);
+        }
+
+        function jumpTo(index) {
+            if (intervalId) clearTimeout(intervalId);
+            loadSplat(index);
+        }
+
+        // ── Controls ──
+        document.getElementById('prevBtn').addEventListener('click', () => {
+            jumpTo((currentIndex - 1 + splats.length) % splats.length);
+        });
+
+        document.getElementById('nextBtn').addEventListener('click', () => {
+            jumpTo((currentIndex + 1) % splats.length);
+        });
+
+        document.getElementById('autoBtn').addEventListener('click', () => {
+            autoCycle = !autoCycle;
+            const btn = document.getElementById('autoBtn');
+            const label = document.getElementById('auto-label');
+            label.textContent = autoCycle ? 'Auto' : 'Manual';
+            btn.classList.toggle('playing', autoCycle);
+
+            if (!autoCycle) {
+                if (intervalId) clearInterval(intervalId);
+                if (progressIntervalId) cancelAnimationFrame(progressIntervalId);
+                if (preloadTimeoutId) clearTimeout(preloadTimeoutId);
+                document.getElementById('progress-bar').style.display = 'none';
+                progressFill.style.width = '0%';
+            } else {
+                startProgress();
+                startCycle();
+                schedulePreload();
+            }
+        });
+
+        // ── Refresh-seconds control ──
+                function updateIntervalDisplay() {
+            const val = parseInt(document.getElementById('intervalInput').value, 10);
+            const display = document.getElementById('intervalDisplay');
+            if (val <= 30) {
+                display.textContent = val + 's';
+            } else {
+                display.textContent = 'All';
+            }
+        }
+        
+        function commitInterval() {
+            const val = parseInt(document.getElementById('intervalInput').value, 10);
+            if (val <= 30) {
+                CYCLE_MS = val * 1000;
+            } else {
+                const dur = (typeof ytPlayer !== 'undefined' && ytPlayer && ytPlayer.getDuration) ? ytPlayer.getDuration() : 300;
+                CYCLE_MS = (dur > 0 ? dur : 300) * 1000;
+            }
+            startProgress();
+            if (autoCycle) {
+                startCycle();
+                schedulePreload();
+            }
+        }
+
+        const intervalInput = document.getElementById('intervalInput');
+        intervalInput.addEventListener('input', updateIntervalDisplay);
+        intervalInput.addEventListener('change', commitInterval);
+
+        // ── Indoor/Outdoor filter ──
+        function applyFilter(filter) {
+            activeFilter = filter;
+            if (filter === 'all') splats = allSplats.filter(s => s.setting === 'indoor' || s.setting === 'outdoor');
+            else splats = allSplats.filter(s => s.setting === filter);
+
+            // Update button states
+            document.getElementById('filterAll').classList.toggle('active-filter', filter === 'all');
+            document.getElementById('filterIndoor').classList.toggle('active-filter', filter === 'indoor');
+            document.getElementById('filterOutdoor').classList.toggle('active-filter', filter === 'outdoor');
+
+            buildThumbs();
+            if (splats.length > 0) {
+                loadSplat(0, false);
+                startCycle();
+            }
+        }
+        document.getElementById('filterAll').addEventListener('click', () => applyFilter('all'));
+        document.getElementById('filterIndoor').addEventListener('click', () => applyFilter('indoor'));
+        document.getElementById('filterOutdoor').addEventListener('click', () => applyFilter('outdoor'));
+
+        // ── YouTube Audio ──
+        var tag = document.createElement('script');
+        tag.src = 'https://www.youtube.com/iframe_api';
+        tag.fetchPriority = 'high';
+        var firstScriptTag = document.getElementsByTagName('script')[0];
+        firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+
+        var ytPlayer;
+        var videoId = 'LJbxLPs_JBs';
+        var playerReady = false;
+        var audioRequested = false;
+        var audioStarted = false;
+
+        function requestAudio() {
+            if (audioStarted || !playerReady) return;
+            audioStarted = true;
+            tryAutoplay(true);
+            
+            // Check after 1s if blocked
+            setTimeout(function() {
+                if (ytPlayer.getPlayerState && ytPlayer.getPlayerState() !== YT.PlayerState.PLAYING) {
+                    tryAutoplay(false);
+                    enableAudioOnInteraction();
+                }
+            }, 1000);
+        }
+
+        let audioInitialized = false;
+        let userPausedAudio = false;
+
+        function tryAutoplay(unmute = false) {
+            if (!playerReady || !ytPlayer) return;
+            
+            if (!audioInitialized) {
+                var dur = ytPlayer.getDuration() || 0;
+                if (dur > 0) {
+                    var intervalSec = CYCLE_MS / 1000;
+                    var maxStart = Math.max(0, dur - intervalSec);
+                    if (maxStart < 0) maxStart = 0;
+                    var startTime = Math.floor(Math.random() * maxStart);
+                    ytPlayer.seekTo(startTime, true);
+                    audioInitialized = true;
+                }
+            }
+
+            if (unmute) {
+                ytPlayer.unMute();
+                ytPlayer.setVolume(100);
+            } else {
+                ytPlayer.mute();
+            }
+
+            ytPlayer.playVideo();
+
+            // Update UI state
+            const btn = document.getElementById('audioBtn');
+            const label = document.getElementById('audio-label');
+
+            // Check if playing and unmuted
+            setTimeout(() => {
+                const isPlaying = ytPlayer.getPlayerState && ytPlayer.getPlayerState() === YT.PlayerState.PLAYING;
+                const isMuted = ytPlayer.isMuted && ytPlayer.isMuted();
+
+                if (isPlaying && !isMuted) {
+                    btn.classList.add('playing');
+                    label.textContent = 'Playing';
+                } else if (isPlaying && isMuted) {
+                    btn.classList.remove('playing');
+                    label.textContent = 'Unmute';
+                }
+            }, 500);
+        }
+
+        window.onYouTubeIframeAPIReady = function() {
+            ytPlayer = new YT.Player('player', {
+                height: '315',
+                width: '560',
+                videoId: videoId,
+                playerVars: {
+                    'autoplay': 1, 'controls': 0, 'disablekb': 1,
+                    'modestbranding': 1, 'rel': 0, 'loop': 1, 'playlist': videoId
+                },
+                events: {
+                    'onReady': function() {
+                        playerReady = true;
+                        updateIntervalDisplay();
+                        commitInterval();
+                    },
+                    'onStateChange': function(e) {
+                        if (e.data === YT.PlayerState.ENDED) ytPlayer.playVideo();
+                        // Update button state to reflect actual playback
+                        if (e.data === YT.PlayerState.PLAYING) {
+                            document.getElementById('audioBtn').classList.add('playing');
+                            document.getElementById('audio-label').textContent = 'Playing';
+                        }
+                    }
+                }
+            });
+        };
+
+        document.getElementById('audioBtn').addEventListener('click', function() {
+            const btn = this;
+            const label = document.getElementById('audio-label');
+            if (!playerReady) { label.textContent = 'Loading…'; return; }
+            // Toggle audio
+            if (ytPlayer.getPlayerState && ytPlayer.getPlayerState() === YT.PlayerState.PLAYING) {
+                if (ytPlayer.isMuted && ytPlayer.isMuted()) {
+                    ytPlayer.unMute();
+                    ytPlayer.setVolume(100);
+                    btn.classList.add('playing');
+                    label.textContent = 'Playing';
+                    userPausedAudio = false;
+                } else {
+                    ytPlayer.pauseVideo();
+                    btn.classList.remove('playing');
+                    label.textContent = 'Audio';
+                    userPausedAudio = true;
+                }
+            } else {
+                tryAutoplay(true);
+                userPausedAudio = false;
+            }
+        });
+
+        // ── Keyboard shortcuts ──
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowLeft') jumpTo((currentIndex - 1 + splats.length) % splats.length);
+            if (e.key === 'ArrowRight') jumpTo((currentIndex + 1) % splats.length);
+            if (e.key === ' ') { e.preventDefault(); document.getElementById('autoBtn').click(); }
+            showUI(); // reveal on keyboard too
+        });
+
+        // ── Temporary UI Reveal (keyboard/init) ──
+        let uiTimer = null;
+        const UI_HIDE_DELAY = 2500; // ms after last interaction
+
+        function showUI() {
+            document.body.classList.add('ui-visible');
+            if (uiTimer) clearTimeout(uiTimer);
+            uiTimer = setTimeout(() => document.body.classList.remove('ui-visible'), UI_HIDE_DELAY);
+        }
+
+        // Show UI initially then fade after delay
+        showUI();
+
+        // ── Init ──
+        buildThumbs();
+        
+        // Delay splat initialization slightly to give YouTube IFrame API network bandwidth precedence
+        setTimeout(() => {
+            loadSplat(0, false);
+            startCycle();
+        }, 150);
+
+        // Handle first load with an "Enter" interaction to bypass Chrome's audio restriction
+        activeFrame.addEventListener('load', function onFirstLoad() {
+            const loaderRing = document.querySelector('.loader-ring');
+            const loaderText = document.querySelector('.loader-text');
+            
+            loaderRing.style.display = 'none';
+            loaderText.textContent = "Click anywhere to enter";
+            loadingOverlay.style.cursor = 'pointer';
+            
+            loadingOverlay.addEventListener('click', function() {
+                loadingOverlay.classList.add('hidden');
+                
+                // Manually trigger the audio securely from a direct user gesture
+                if (!userPausedAudio) {
+                    tryAutoplay(true);
+                }
+            }, { once: true });
+            
+            activeFrame.removeEventListener('load', onFirstLoad);
+        });
+
+
+    </script>
+</body>
+</html>
